@@ -1,0 +1,6 @@
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/main.cpp")
+    add_executable(app3 main.cpp)
+    target_compile_features(app3 PRIVATE cxx_std_23)
+    target_link_libraries(app3 PRIVATE lib3)
+    set_target_properties(app3 PROPERTIES OUTPUT_NAME crypto)
+endif()
