@@ -1,5 +1,9 @@
 add_library(lib1)
 
+if(TARGET crypto_std_modules)
+    target_link_libraries(lib1 PUBLIC crypto_std_modules)
+endif()
+
 target_compile_features(lib1
         PUBLIC
             cxx_std_23

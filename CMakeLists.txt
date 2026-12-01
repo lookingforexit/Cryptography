@@ -19,6 +19,9 @@ set(CMAKE_CXX_SCAN_FOR_MODULES ON)
 
 include(CTest)
 
+include(cmake/LibcxxModules.cmake)
+
 add_subdirectory(Lab1)
 add_subdirectory(Lab2)
 add_subdirectory(Lab3)
+add_subdirectory(Lab4)
